@@ -60,10 +60,7 @@ As Team Lead and IoT Architect of a 6-member interdisciplinary team (ECE & IT):
 - Architected the Node.js state machine and the structural data pipelines.
 - Coordinated cross-domain integration, ensuring the embedded signal conditioning effectively fed the backend event-driven architecture.
 
-## Demo
 
-*(Placeholder for dashboard visualization / system test video)*
-`[Link to Demo]`
 
 ## Limitations
 
